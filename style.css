@@ -1,0 +1,119 @@
+/* ==========================
+   UMKM Tempe Berkah Nusantara
+========================== */
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* Navbar */
+.navbar-brand{
+    font-size: 1.5rem;
+}
+
+.nav-link{
+    font-weight: 500;
+    transition: .3s;
+}
+
+.nav-link:hover{
+    color: #ffc107 !important;
+}
+
+.nav-link.active{
+    color: #ffc107 !important;
+}
+
+/* Hero */
+.hero{
+    padding: 90px 0;
+}
+
+.hero h1{
+    color: #198754;
+    font-weight: bold;
+}
+
+.hero img{
+    border-radius: 20px;
+}
+
+/* Tombol */
+.btn-success{
+    border-radius: 30px;
+    padding: 10px 25px;
+    transition: .3s;
+}
+
+.btn-success:hover{
+    transform: scale(1.05);
+}
+
+/* Card Produk */
+.card{
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: .4s;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 15px 25px rgba(0,0,0,.2);
+}
+
+.card img{
+    height: 230px;
+    object-fit: cover;
+}
+
+/* Icon */
+.bi{
+    transition: .3s;
+}
+
+.bi:hover{
+    color: orange;
+}
+
+/* Footer */
+footer{
+    margin-top: 40px;
+}
+
+footer p{
+    margin: 0;
+}
+
+/* Judul */
+h2{
+    color: #198754;
+    font-weight: bold;
+}
+
+/* Form */
+.form-control{
+    border-radius: 10px;
+}
+
+textarea{
+    resize: none;
+}
+
+/* Responsive */
+@media (max-width:768px){
+
+.hero{
+    text-align:center;
+}
+
+.hero img{
+    margin-top:30px;
+}
+
+.hero h1{
+    font-size:2rem;
+}
+
+}
